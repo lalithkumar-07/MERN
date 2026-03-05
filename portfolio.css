@@ -1,0 +1,43 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    background-color: lightseagreen;
+}
+.logo>img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.navlinks{
+    margin-left: auto ;
+}
+.navlinks a{
+    text-decoration: none;
+    padding: 10px;
+}
+.navlinks a:hover{
+    color: red;
+}
+.navlinks a.active{
+    color: red;
+}
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    padding: 20px;
+}
+.profile>img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+.content{
+    width: 50%;
+}
+@media (max-width: 500px) {
+    .content{
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,23 @@
+/* body{
+    background-color: aqua;
+} */
+ .parent{
+    border: 2px solid greenyellow;
+    display: flex;
+    gap: 3px;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    align-items: center;
+    
+ }
+ .child{
+    background-color: lightgray;
+    height: 100px;
+    width: 100px;
+    text-align: center;
+ }
+ @media (max-width: 500px) {
+    .parent{
+        flex-direction: row;
+    }
+ }
